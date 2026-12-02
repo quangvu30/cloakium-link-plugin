@@ -78,6 +78,11 @@ Keep the key in an environment variable; never commit it.
 - Privacy policy: https://cloakium.site/policy#privacy
 - Terms: https://cloakium.site/policy#terms
 
+## License
+
+Apache License 2.0, see `LICENSE`. The Cloakium name and logo are not covered by it (see `NOTICE`).
+Using the Cloakium service is governed by its own terms: https://cloakium.site/policy#terms
+
 ## Development
 
 Files other than this README are generated from the Cloakium repo
